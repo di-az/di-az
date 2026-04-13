@@ -1,4 +1,8 @@
-## Hi there 👋
+### Hi there 👋
+
+💻 Software Engineer based in Mexico<br>
+☁️ Interested in everything Cloud Native<br>
+💼 Currently looking for new job opportunities
 
 <!--
 **Di-az/di-az** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
