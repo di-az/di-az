@@ -1,7 +1,7 @@
 ### Hi there 👋
 
 💻 Software Engineer based in Mexico<br>
-☁️ Interested in everything Cloud Native<br>
+☁️ Interested in Backend Development and everything Cloud Native<br>
 💼 Currently looking for new job opportunities
 
 <!--
