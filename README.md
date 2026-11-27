@@ -2,6 +2,8 @@
 
 💻 Software Engineer based in Mexico<br>
 ☁️ Interested in Backend Development and everything Cloud Native<br>
+
+Currently working in hypervisor land
 <!-- 💼 Currently looking for new job opportunities -->
 
 <!--
